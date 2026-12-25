@@ -8,9 +8,13 @@
 - [Android APK](https://github.com/yx3110/remote-vibe/releases/latest/download/Remote-Vibe.apk) · Android 8 或更新版本
 - [最新版本、安装说明和 SHA-256 校验文件](https://github.com/yx3110/remote-vibe/releases/latest)
 
-当前是 **0.5.39 测试版**。Mac 版尚未完成 Apple Developer ID 签名与公证，也未上架 Mac App Store；Android 尚未上架 Google Play。Intel Mac 和 iOS 版本暂未提供。
+当前是 **[0.5.48 测试版](https://github.com/yx3110/remote-vibe/releases/tag/v0.5.48)**。Mac 版尚未完成 Apple Developer ID 签名与公证，也未上架 Mac App Store；Android 尚未上架 Google Play。Intel Mac 和 iOS 版本暂未提供。
 
 界面支持简体中文、繁體中文、English、日本語、Español、Italiano 和 Deutsch，可跟随系统或手动选择。手机「设置 → 语言」与 Mac 菜单栏的语言选择互不影响，离线也可切换。
+
+## 在手机上查看 cmux 会话
+
+Mac 和 Android 都更新到 0.5.48 后，在手机的「正在运行」中搜索 **cmux**。Codex、Claude Code 和 Antigravity 有匹配的本机记录时，可以查看进度并翻阅对话。没有正文的会话可能只显示状态。cmux 会话仅供查看，不能在会话页发消息或关闭窗口。
 
 ## 首次连接
 
